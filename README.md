@@ -4,13 +4,13 @@ A fun and interactive two-player dice game built using HTML, CSS, and JavaScript
 
 ## Table of Contents
 
-- [🚀 Features](#🚀features)
-- [🛠️ Technologies Used](#🛠️technologies-used)
-- [📁 Project Structure](#📁project-structure)
-- [🎮 How to Play](#🎮how-to-play)
-- [⚙️ How It Works (Logic Overview)](#⚙️how-it-works-logic-overview)
-- [📸 UI Highlights](#📸ui-highlights)
-- [✨ Future Improvements](#✨future-improvements)
+- [🚀 Features](#features)
+- [🛠️ Technologies Used](#technologies-used)
+- [📁 Project Structure](#project-structure)
+- [🎮 How to Play](#how-to-play)
+- [⚙️ How It Works (Logic Overview)](#how-it-works-logic-overview)
+- [📸 UI Highlights](#ui-highlights)
+- [✨ Future Improvements](#future-improvements)
 - [👨‍💻 Author](#👨‍💻author)
 
 ## 🚀Features
@@ -74,5 +74,3 @@ Simple-Dice-Game/
 
 Sineth Wickramaratna  
 © 2026
-
-Feel free to customize any section according to your preferences or specific details about your project!
